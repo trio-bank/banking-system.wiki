@@ -1,6 +1,6 @@
 
 
-### ## Team Roles and Responsibilities 
+### Team Roles and Responsibilities 
 
  # Team Member  | Role| Responsibilities
 
